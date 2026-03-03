@@ -1,0 +1,12 @@
+# Virtual Environments
+env/
+venv/
+
+# Django stuff
+db.sqlite3
+__pycache__/
+*.pyc
+*.pyo
+
+# Secret files (if you create an .env later)
+.env
